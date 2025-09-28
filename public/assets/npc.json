@@ -1,0 +1,61 @@
+{
+  "frames": {
+    "npc_idle_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      }
+    },
+    "npc_idle_1.png": {
+      "frame": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      }
+    }
+  },
+  "animations": {
+    "idle": [
+      "npc_idle_0.png",
+      "npc_idle_1.png"
+    ]
+  },
+  "meta": {
+    "app": "Codex example",
+    "version": "1.0.0",
+    "image": "npc.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 32,
+      "h": 16
+    },
+    "scale": "1"
+  }
+}
