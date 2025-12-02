@@ -3,6 +3,8 @@ import { Viewport } from 'pixi-viewport'
 import type { AnimatedSprite, Container } from 'pixi.js'
 import type { Input } from './input'
 import * as sound from '@pixi/sound'
+import { Localization } from '@/services/Localization'
+import { useGameStore } from '@/stores/game'
 
 export type Systems = { destroy(): void }
 
@@ -34,7 +36,6 @@ export function createSystems(ctx: SystemsContext): Systems {
 
   function destroy() {
     ticker.remove(tick)
-    ticker.stop()
   }
 
   return { destroy }
@@ -80,8 +81,10 @@ function tickInteraction(ctx: SystemsContext) {
     if (sound.sound.exists('talk')) {
       sound.sound.play('talk', { volume: 0.6 })
     }
-    const line = 'Bonjour! Tu veux du pain? (This would open your dialog UI)'
-    console.info(line)
+    const game = useGameStore()
+    const lines = Localization.dual('npc.greeting')
+    const hint = Localization.dual('npc.hint')
+    game.showSubtitle({ primary: `${lines.primary} ${hint.primary}`.trim(), secondary: `${lines.secondary} ${hint.secondary}`.trim() })
   }
 }
 

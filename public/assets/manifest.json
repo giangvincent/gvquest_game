@@ -1,0 +1,41 @@
+{
+  "bundles": [
+    {
+      "name": "core",
+      "assets": [
+        {
+          "alias": "tiles",
+          "src": "/assets/tileset.json"
+        },
+        {
+          "alias": "hero",
+          "src": "/assets/hero.json"
+        },
+        {
+          "alias": "npc",
+          "src": "/assets/npc.json"
+        },
+        {
+          "alias": "font_ui",
+          "src": "/assets/fonts/PixelMini.fnt"
+        },
+        {
+          "alias": "sfx_step",
+          "src": "/assets/sfx/step.wav"
+        },
+        {
+          "alias": "sfx_talk",
+          "src": "/assets/sfx/talk.wav"
+        },
+        {
+          "alias": "sfx_pickup",
+          "src": "/assets/sfx/pickup.wav"
+        },
+        {
+          "alias": "tree_sprite",
+          "src": "/assets/tree_sprite.json"
+        }
+      ]
+    }
+  ]
+}

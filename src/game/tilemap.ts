@@ -40,7 +40,7 @@ export function createTilemap({ root }: CreateTilemapArgs) {
 
   world.addChildAt(floor, 0)
 
-  const heroSheet = Assets.get('hero') as Spritesheet | undefined
+  const heroSheet = Assets.get('tree_sprite') as Spritesheet | undefined
   const heroFrames = heroSheet?.animations?.walk ?? []
   const player = new AnimatedSprite(heroFrames.length ? heroFrames : [Texture.WHITE])
   player.width = TILE
