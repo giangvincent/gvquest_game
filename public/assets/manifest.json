@@ -34,6 +34,10 @@
         {
           "alias": "tree_sprite",
           "src": "/assets/tree_sprite.json"
+        },
+        {
+          "alias": "desert_tiles",
+          "src": "/assets/desert_tileset.json"
         }
       ]
     }

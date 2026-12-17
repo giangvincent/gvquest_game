@@ -2,7 +2,7 @@ import { Container, Graphics, Text } from 'pixi.js'
 import { Viewport } from 'pixi-viewport'
 import type { Application } from 'pixi.js'
 import type { Scene } from '../SceneManager'
-import { createTilemap } from '../tilemap'
+import { createDesertMap } from '../desertMap'
 import { createSystems, type Systems } from '../systems'
 import { setupInput, teardownInput, type Input } from '../input'
 import { Localization } from '@/services/Localization'
@@ -44,7 +44,7 @@ export class HubScene implements Scene {
 
     this.input = setupInput()
 
-    const { player, world, colliders, npc } = createTilemap({ root: this.root })
+    const { player, world, colliders, npc } = createDesertMap({ root: this.root })
 
     this.systems = createSystems({
       app,
